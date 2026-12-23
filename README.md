@@ -4,7 +4,7 @@ I build AI applications end to end: Gemini agents and document tools, LLM workfl
 
 Final-year B.Tech, Computer Science (AI & Analytics), MIT Art, Design and Technology University, Pune · graduating 2027.
 
-**Portfolio:** [black-signal-portfolio.vercel.app](https://black-signal-portfolio.vercel.app) · **Email:** sumitpachkore@gmail.com · **LinkedIn:** [sumit-pachkore-685b9228a](https://www.linkedin.com/in/sumit-pachkore-685b9228a)
+**Portfolio:** [black-signal-portfolio.vercel.app](https://black-signal-portfolio.vercel.app) · **Email:** sumitpachkore@gmail.com · **LinkedIn:** [sumitpachkore](https://www.linkedin.com/in/sumitpachkore)
 
 ### Projects
 
